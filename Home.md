@@ -1,1 +1,4 @@
-Welcome to the linuxsystemprogram wiki!
+# プロセス
+## プロセスID
+* アイドルプロセスのIDは0になる。
+* initプロセスのIDは1になる。
